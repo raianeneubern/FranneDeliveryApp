@@ -1,0 +1,29 @@
+git config --global user.name raianeneubern
+git config --global user.email raianeneubern@gmail.com
+
+
+--Criar o projeto 1 vez
+npx create-expo-app@latest FranneDelivery
+
+--Limpando o template 
+cd FranneDelivery
+npm run reset-project  (pressionar n)
+
+--Criar uma pasta constants
+--Criar um arquivo Colors.ts na pasta constants
+
+--Criar uma pasta components
+--Criar um arquivo  CustomHeader.tsx e executar rnfs
+-- ao baixar o projeto do Github
+
+
+
+------------------------------------------------------------------------------------------------
+
+npm i
+
+installar a extensão es7 +React
+ 
+rodar:
+npx  expo start --localhost --android
+npx expo start --web
