@@ -16,9 +16,9 @@ npm run reset-project  (pressionar n)
 --Criar um arquivo  CustomHeader.tsx e executar rnfs
 -- ao baixar o projeto do Github
 
-
-
-------------------------------------------------------------------------------------------------
+npm i @gorhom/bottom-sheet
+npx expo install react-native-reanimated react-native=gesture-handler
+npx expo customize babel.config.js
 
 npm i
 
@@ -27,3 +27,5 @@ installar a extensão es7 +React
 rodar:
 npx  expo start --localhost --android
 npx expo start --web
+
+
