@@ -19,6 +19,7 @@ npm i @gorhom/bottom-sheet
 npx expo install react-native-reanimated react-native-gesture-handler
 npx expo customize babel.config.js
 
+cd FranneDelivery
 npm i
 
 installar a extensão es7 +React
