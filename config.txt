@@ -26,6 +26,6 @@ installar a extensão es7 +React
  
 rodar:
 npx  expo start --localhost --android
-npx expo start --web
+npx expo start 
 
 
